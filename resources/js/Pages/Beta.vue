@@ -5,11 +5,8 @@ import GoogleButton from '@/Components/GoogleButton.vue';
 import BrandMark from '@/Components/BrandMark.vue';
 import {
     FlaskConical, Target, Share2, Radio, Trash2, ShieldOff, EyeOff, Bot,
-    Users, Waypoints, Bug, Award, ArrowRight, Check, Send, Github,
+    Users, Waypoints, Bug, Award, ArrowRight, Check, Send,
 } from 'lucide-vue-next';
-
-const REPO_URL = 'https://github.com/rocketskatesninja/toady.net';
-
 
 // what a beta test run actually looks like
 const ask = [
@@ -167,30 +164,6 @@ const root = useReveal(); // fades each .reveal block in as it scrolls into view
             </div>
         </section>
 
-        <!-- OPEN SOURCE -->
-        <section class="max-w-5xl mx-auto px-4 pb-8">
-            <div class="reveal border border-line rounded-lg bg-surface p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-5 justify-between">
-                <div class="min-w-0">
-                    <div class="flex items-center gap-2.5">
-                        <Github :size="22" class="text-accent shrink-0" :stroke-width="1.75" />
-                        <h2 class="font-mono text-lg text-ink tracking-tight">Built in the open.</h2>
-                    </div>
-                    <p class="mt-1.5 text-sm text-ink-dim leading-relaxed max-w-xl">
-                        toady is open source — Laravel, Vue, and Inertia. Read the code to see how the ephemeral
-                        and no-Intel-scraping promises are actually enforced, file an issue, or self-host your own.
-                    </p>
-                </div>
-                <div class="shrink-0 w-full sm:w-auto">
-                    <a :href="REPO_URL" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center gap-2.5 rounded-lg border border-accent/50 bg-accent/10 px-4 py-2.5 font-mono text-sm text-accent hover:bg-accent/20">
-                        <Github :size="16" class="shrink-0" />
-                        <span class="flex-1 whitespace-nowrap">View on GitHub</span>
-                        <ArrowRight :size="14" class="shrink-0" />
-                    </a>
-                </div>
-            </div>
-        </section>
-
         <!-- COMMUNITY / TELEGRAM -->
         <section class="max-w-5xl mx-auto px-4 pb-8">
             <div class="reveal border border-sky-400/30 bg-sky-400/5 rounded-lg p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-5 justify-between">
@@ -242,7 +215,6 @@ const root = useReveal(); // fades each .reveal block in as it scrolls into view
                     <Link href="/" class="hover:text-accent">home</Link>
                     <Link v-if="$page.props.showcaseEnabled" href="/showcase" class="hover:text-accent">showcase</Link>
                     <Link href="/guide" class="hover:text-accent">guide</Link>
-                    <a :href="REPO_URL" target="_blank" rel="noopener noreferrer" class="hover:text-accent">source</a>
                     <Link href="/privacy" class="hover:text-accent">privacy</Link>
                     <Link href="/terms" class="hover:text-accent">terms</Link>
                 </nav>
